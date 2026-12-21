@@ -43,4 +43,4 @@
 
 ## Як цитувати
 
-Smysh, O. (2026). *Ukrainian name variants* (1.0.0) [Data set]. Zenodo. DOI: TODO
+Smysh, O. (2026). *Ukrainian name variants* (1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25494264
