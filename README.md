@@ -18,7 +18,7 @@ Variants (diminutives, colloquial, foreign and spelling forms) of 26 Ukrainian f
 - 26 names, 1051 unique variants
 - 15 variants belong to several names, for example «ася» (аліса, анастасія, анна). This is intentional.
 
-<img src="name_counts.png" alt="Number of variants per name" width="500">
+<img src="name_counts.png" alt="Number of variants per name" width="650">
 
 **Source:** respondents submitted the variants through a form created by the author. The author compiled and cleaned the list.
 
