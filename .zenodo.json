@@ -1,0 +1,10 @@
+{
+  "title": "Ukrainian name variants",
+  "upload_type": "dataset",
+  "description": "<p>Variants of 26 Ukrainian first names (1051 unique variants) with a notebook for clustering them and predicting the full name of an unseen variant. The variants were collected by the author through a form. Data: CC BY 4.0. Code: MIT.</p><p>Варіанти 26 українських імен (1051 різний варіант) і ноутбук, який групує їх у кластери та визначає повне імʼя для нового варіанта.</p>",
+  "creators": [{"name": "Smysh, Oleh", "affiliation": "National University of Kyiv-Mohyla Academy"}],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "ukr",
+  "keywords": ["Ukrainian language", "first names", "diminutives", "name matching", "clustering"]
+}
