@@ -4,7 +4,7 @@
 
 Variants (diminutives, colloquial, foreign and spelling forms) of 26 Ukrainian first names, with a notebook that clusters them and predicts the full name of an unseen variant.
 
-![Name clusters](clusters_guided.png)
+<img src="clusters_guided.png" alt="Name clusters" width="650">
 
 ## Data
 
@@ -18,7 +18,7 @@ Variants (diminutives, colloquial, foreign and spelling forms) of 26 Ukrainian f
 - 26 names, 1051 unique variants
 - 15 variants belong to several names, for example «ася» (аліса, анастасія, анна). This is intentional.
 
-![Number of variants per name](name_counts.png)
+<img src="name_counts.png" alt="Number of variants per name" width="500">
 
 **Source:** respondents submitted the variants through a form created by the author. The author compiled and cleaned the list.
 
